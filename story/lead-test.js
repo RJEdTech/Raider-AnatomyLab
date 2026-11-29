@@ -1,0 +1,21 @@
+/* Test yourself questions for "How does lead get into a kid's bones?" Steps are 1-based story steps. */
+TestYourself.mount({lab:'AnatomyLab',id:'lead',title:'Raider AnatomyLab · How does lead get into a kid’s bones?',el:'#ty',scrollTo:'#story',go:i=>window.Story.go(i),
+ questions:[
+ {q:'For a 2-year-old, what is the main way lead from household dust gets into the body?',choices:['Swallowing it, from hands and toys that go in the mouth','Through the skin of the hands','Through the eyes','Only through breathing'],answer:0,
+  hint:'Watch where her hand goes in step 2.',step:2,stepName:'hands and mouths',
+  why:'Young children put hands and toys in their mouths many times an hour, so swallowed dust is the main route. Breathing it in matters too, but less.'},
+ {q:'Why can lead ions pass through the gut wall’s calcium doors?',choices:['Pb²⁺ has the same charge as Ca²⁺ and almost the same size','Lead is much smaller than calcium','Lead dissolves the doors','The doors only check for metals'],answer:0,
+  hint:'Compare the two ions in the step 3 panel.',step:3,stepName:'why lead gets through the gut',
+  why:'Both are 2+ ions, about 100 pm and 119 pm across. The carriers built for calcium can’t tell them apart well, so lead rides in.'},
+ {q:'A child swallows 20 µg of soluble lead on an empty stomach and absorbs about 50% of it. An adult swallows the same amount and absorbs about 8%. How many more micrograms does the child absorb?',answer:8.4,tol:.3,unit:'µg',
+  hint:v=>Math.abs(v-10)<.3?'That is just the child. Subtract what the adult absorbs.':'Child: 20 × 0.50. Adult: 20 × 0.08. Subtract.',step:3,stepName:'why lead gets through the gut',
+  why:'10 µg − 1.6 µg = 8.4 µg. Same dust, more than six times as much in the child’s blood.'},
+ {q:'Which snack, eaten before playing outside in a dusty yard, would most lower how much lead a child absorbs?',choices:['A cheese stick and an orange','Nothing: play on an empty stomach','A can of soda','A bag of chips'],answer:0,
+  hint:'In step 3, what did milk do at the calcium doors?',step:3,stepName:'why lead gets through the gut',
+  why:'Food, and especially calcium, competes with lead at the gut’s doors. An empty stomach lets more lead in.'},
+ {q:'A teen had high lead exposure as a toddler. Today her blood test is low. Why could lead still affect her body?',choices:['Most of it is stored in bone, and bone releases some back into the blood over years','Lead stays in the blood forever','The blood test is always wrong','Lead turns into a different metal in the body'],answer:0,
+  hint:'Slide time forward in step 4. Where are the dots?',step:4,stepName:'where the lead stays',
+  why:'Lead leaves blood in about a month but stays in bone for decades. Growth spurts and pregnancy remodel bone and can return lead to the blood.'},
+ {q:'Why does lead weaken signals between nerve cells?',choices:['It blocks calcium channels, so less calcium triggers the release of messenger chemicals','It cuts the nerve cells in half','It adds extra messenger chemicals','It speeds up every signal'],answer:0,
+  hint:'In step 5, what sat in the channels when you added lead?',step:5,stepName:'why kids’ brains are hit hardest',
+  why:'Calcium rushing in is the trigger for release. With lead in the channels, less calcium gets in and less messenger is released: a weaker signal.'}]});
